@@ -1,0 +1,134 @@
+/* public/style.css */
+/* Explicação: Estilos básicos, layout responsivo e design criativo (Timeline/Cards). */
+
+/* 1. Reset Básico e Variáveis (Tema) */
+:root {
+    --cor-fundo: #f4f7f6;
+    --cor-primaria: #007bff; /* Azul vibrante */
+    --cor-secundaria: #343a40; /* Cinza escuro */
+    --cor-texto: #333;
+    --cor-card-fundo: #ffffff;
+    --cor-sombra: rgba(0, 0, 0, 0.1);
+}
+
+/* Tema Escuro: Demonstra a interatividade da Missão 1 */
+body.dark-mode {
+    --cor-fundo: #1e1e1e;
+    --cor-primaria: #17a2b8; /* Ciano para contraste */
+    --cor-secundaria: #f8f9fa;
+    --cor-texto: #e9ecef;
+    --cor-card-fundo: #2c2c2c;
+    --cor-sombra: rgba(255, 255, 255, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.header {
+    background-color: var(--cor-primaria);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.btn {
+    /* Estilo do botão de interatividade */
+    background-color: var(--cor-secundaria);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* 4. Trilha de Missões (Grid/Flexbox para Responsividade) */
+
+.missoes-container {
+    /* Explicação: Usa Grid para um layout responsivo de cards (estilo marketplace - Missão 4) */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 25px;
+}
+
+.missao-card {
+    background-color: var(--cor-card-fundo);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px var(--cor-sombra);
+    border-left: 5px solid var(--cor-primaria); /* Destaque visual */
+    transition: transform 0.3s;
+}
+
+.missao-card h3 {
+    color: var(--cor-primaria);
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.badge {
+    /* Estilo de "conquista" */
+    display: inline-block;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8em;
+    margin-top: 10px;
+}
+
+.tecnologias-list {
+    /* Usa Flexbox para organizar as tecnologias (tags) */
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tecnologias-list li {
+    background-color: var(--cor-secundaria);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.75em;
+}
+
+/* Cards de Habilidade */
+.habilidades-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.habilidade-card {
+    flex: 1;
+    min-width: 250px;
+    /* Estilos de Card... */
+}
+
+/* Media Query para Responsividade Móvel (Mobile First) */
+@media (max-width: 768px) {
+    .missoes-container {
+        /* Garante uma única coluna em telas menores */
+        grid-template-columns: 1fr; 
+    }
+
+    .habilidades-grid {
+        flex-direction: column; /* Empilha os cards no mobile */
+    }
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trilha de Evolução Full Stack</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header class="header">
+        <h1>&lt;Evolução Full Stack /&gt;</h1>
+        <p>A Jornada de Aprendizado em Laboratório de Programação (DEBX)</p>
+        <button id="theme-toggle" class="btn"><i class="fas fa-moon"></i> Alternar Tema</button>
+    </header>
+
+    <main class="container">
+        <section id="trilha-missoes" class="trilha-missoes">
+            <h2>Missões e Conquistas</h2>
+            <div id="missoes-container" class="missoes-container">
+                <p>Carregando dados das Missões...</p>
+            </div>
+        </section>
+
+        <section class="habilidades">
+            <h2>Resumo de Habilidades Adquiridas 💡</h2>
+            <div class="habilidades-grid">
+                <div class="habilidade-card">
+                    <h3>Frontend</h3>
+                    <ul>
+                        <li><i class="fas fa-code"></i> HTML Semântico e **CSS Responsivo**</li>
+                        <li><i class="fas fa-tachometer-alt"></i> CRUD, DOM e Lógica JavaScript (ES6+)</li>
+                        <li><i class="fas fa-database"></i> Persistência Local (LocalStorage) e UX</li>
+                    </ul>
+                </div>
+                <div class="habilidade-card">
+                    <h3>Backend & APIs</h3>
+                    <ul>
+                        <li><i class="fas fa-server"></i> Configuração de Servidor **Node.js/Express**</li>
+                        <li><i class="fas fa-key"></i> Desenvolvimento de APIs **RESTful** e Rotas **CRUD**</li>
+                        <li><i class="fas fa-shield-alt"></i> Lógica de Negócio e Validação de Dados</li>
+                    </ul>
+                </div>
+                <div class="habilidade-card">
+                    <h3>Full Stack & Processo</h3>
+                    <ul>
+                        <li><i class="fas fa-exchange-alt"></i> **Integração Full Stack** (Fetch, CORS)</li>
+                        <li><i class="fas fa-cloud"></i> Conexão com Bancos em Nuvem (AirTable)</li>
+                        <li><i class="fas fa-users-cog"></i> Metodologias Ágeis (**SCRUM**)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="dashboard-simulacao">
+            <h2>Simulação do Aprendizado da Missão 3 (Chart.js)</h2>
+            <p>Representação visual da competência em visualização de dados:</p>
+            <canvas id="feedbackChart"></canvas>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Desenvolvido com Node.js, HTML, CSS e JavaScript - Compatível com Replit.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

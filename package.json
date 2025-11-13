@@ -1,0 +1,13 @@
+// package.json
+{
+  "name": "fullstack-portfolio",
+  "version": "1.0.0",
+  "description": "Portfólio Full Stack de Laboratório de Programação.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
